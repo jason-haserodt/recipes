@@ -20,6 +20,7 @@
 - [Poop Smoothie](Breakfast/poop_smoothie.md)
 - [Pour Over Coffee](Breakfast/pour_over_coffee.md)
 - [Salsa Rustica with Egg and Pancetta](Breakfast/salsa_rustica_with_egg_and_pancetta.md)
+- [Sausage Strata](Breakfast/sausage_strata.md)
 - [Tumeric Carrot Smoothie](Breakfast/tumeric_carrot_smoothie.md)
 
 ## Condiments
@@ -284,6 +285,7 @@
 - [Rice Pudding](Dessert/rice_pudding.md)
 - [Roasted Brussels Sprouts with Medjool Dates](Side_Dish/roasted_brussels_sprouts_with_dates.md)
 - [Roasted Fennel, Sweet Potato, and Garlic Salad](Side_Dish/roasted_fennel_sweet_potato_salad)
+- [Sausage Strata](Breakfast/sausage_strata.md)
 - [Smash Burgers](Main_Course/smash_burgers.md)
 - [Smoked and Fresh Salmon en Chemise](Main_Course/smoked_and_fresh_salmon.md)
 - [Smoked Beef Ribs](Main_Course/smoked_beef_ribs.md)
@@ -554,6 +556,7 @@
 - [Kielbasa and Cabbage](Main_Course/kielbasa_and_cabbage.md)
 - [Peach Pork Chops](Main_Course/peach_pork_chops.md)
 - [Pork Chops in Lemon-Caper Sauce](Main_Course/pork_chops_lemon-caper_sauce.md)
+- [Sausage Strata](Breakfast/sausage_strata.md)
 - [Smoked Ribs with Carolina-Style BBQ Sauce](Main_Course/smoked_ribs.md)
 - [Spaghetti Aglio e Olio e Salsiccia](Main_Course/spaghetti_aglio_e_olio_e_salsiccia.md)
 - [Spaghetti alla Carbonara](Main_Course/spaghetti_alla_carbonara.md)
