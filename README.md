@@ -189,6 +189,7 @@
 - [Bacon Baked Black Beans](Side_Dish/bacon_black_beans.md)
 - [Badrijani Nigvzit](Side_Dish/badrijani_nigvzit.md)
 - [Baked Eggplant](Side_Dish/baked_eggplant.md)
+- [Balsamic Mushrooms](Side_Dish/balsamic_mushrooms.md)
 - [Braised Greens](Side_Dish/braised_greens.md)
 - [Braised Red Cabbage with Cranberries](Side_Dish/braised_red_cabbage.md)
 - [Broccoli Salad](Side_Dish/broccoli_salad.md)
@@ -230,6 +231,7 @@
 ## American
 
 - [Apple Pie](Dessert/apple_pie.md)
+- [Balsamic Mushrooms](Side_Dish/balsamic_mushrooms.md)
 - [Barley Mushroom Casserole](Main_Course/barley_mushroom_casserole.md)
 - [BBQ](Main_Course/bbq.md)
 - [Beer Bee's Knees](Drinks/beer_bees_knees.md)
@@ -565,6 +567,7 @@
 ## Vegetarian
 
 - [Baked Pasta with Aubergines](Main_Course/baked_pasta_with_aubergines.md)
+- [Balsamic Mushrooms](Side_Dish/balsamic_mushrooms.md)
 - [Bamieh](Main_Course/bamieh.md)
 - [Barley Mushroom Casserole](Main_Course/barley_mushroom_casserole.md)
 - [Borscht](Main_Course/borscht.md)
